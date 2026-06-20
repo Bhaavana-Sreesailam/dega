@@ -1,0 +1,19 @@
+case_id,district,crime_type,date,status
+C001,Prakasam,Vehicle Theft,2026-06-09,Chargesheet Filed
+C002,Guntur,Chain Snatching,2026-06-04,Under Investigation
+C003,Vijayawada,Vehicle Theft,2026-01-03,Chargesheet Filed
+C004,Guntur,Vehicle Theft,2026-05-07,Court Trial
+C005,Guntur,Cheating,2026-05-09,Under Investigation
+C006,Guntur,Narcotics Possession,2026-03-09,Chargesheet Filed
+C007,Guntur,Assault,2026-01-03,Court Trial
+C008,Prakasam,Assault,2026-03-20,Closed
+C009,Prakasam,Cheating,2026-05-04,Court Trial
+C010,Prakasam,Cybercrime,2026-06-20,Closed
+C011,Guntur,Robbery,2026-01-22,Chargesheet Filed
+C012,Nellore,Robbery,2026-02-28,Under Investigation
+C013,Vijayawada,Cybercrime,2026-04-21,Closed
+C014,Guntur,Assault,2026-03-07,Closed
+C015,Prakasam,Chain Snatching,2026-05-24,Chargesheet Filed
+C016,Guntur,Cheating,2026-04-09,Chargesheet Filed
+C017,Nellore,Vehicle Theft,2026-02-27,Under Investigation
+C018,Nellore,Narcotics Possession,2026-03-03,Chargesheet Filed
